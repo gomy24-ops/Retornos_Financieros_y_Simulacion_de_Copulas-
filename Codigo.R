@@ -14,9 +14,9 @@ leer <- function(f) {
 }
 
 # Datos históricos de Exxon Mobil Corporation
-xom <- leer("C:\\Users\\gomy2\\Downloads\\Datos históricos XOM (1).csv")
+xom <- leer("Datos históricos XOM (1).csv")
 # Datos históricos de Chevron Corporation
-cvx <- leer("C:\\Users\\gomy2\\Downloads\\Datos históricos CVX.csv")
+cvx <- leer("Datos históricos CVX.csv")
 
 
 # CVX tiene una fila extra: 25.12.2025 (Navidad, mercado cerrado).
